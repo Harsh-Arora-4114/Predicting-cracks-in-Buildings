@@ -103,4 +103,13 @@ A Python script takes new building data and outputs: Crack Likely: YES / NO
 ```bash
 git clone https://github.com/yourusername/Predicting-Cracks-in-Buildings.git
 cd Predicting-Cracks-in-Buildings
+```
 
+## License
+
+This project is licensed under the MIT License.
+
+## **Author**
+
+Developed by **Harsh Arora**
+---
